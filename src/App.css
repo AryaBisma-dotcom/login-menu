@@ -1,0 +1,16 @@
+
+
+.form-check {
+  display: block;
+  min-height: 1.5rem;
+  margin-bottom: 0.125rem;
+  align-items: center ;
+}
+
+.form-floating{
+  width: 20%;
+}
+
+.w-100 {
+  width: 20%!important;
+}
